@@ -1,4 +1,5 @@
 # EARefiner
+
 The official implementation of “EARefiner: An Endpoint-Aligned Diffusion Trajectory Refiner via Schrödinger Bridges for Multi-Agent Trajectory Prediction.”
 
 ## Installation
